@@ -1,3 +1,10 @@
+# v3.2.0 — Unified Community Release
+- Restore plugin manifest and synchronize active version labels.
+- Clarify plugin and skill import paths and public listing limitations.
+- Preserve original handbook and greeting/workflow instructions.
+- Remove obsolete nested release archive from distribution.
+- Add structural CI validation; runtime testing remains pending.
+
 # Changelog
 
 ## 3.1.0

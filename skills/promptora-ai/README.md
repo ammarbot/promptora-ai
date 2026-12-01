@@ -1,3 +1,2 @@
-Promptora AI v2.1.1 — Public distribution candidate
-
-استخرج المجلد وارفع المهارة إلى منصة تدعم Agent Skills أو شارك الحزمة مع المستخدمين. لا تتضمن الحزمة تكاملات خارجية. النشر في دليل عام يتطلب صلاحية نشر ومراجعة المنصة. الاختبارات السلوكية لم تنفذ.
+# Promptora AI v3.2.0
+Import this skill folder or its skill-only ZIP using a compatible host. Start with SKILL.md; references/handbook.md contains the original reference library. See the repository README for license and installation details. Runtime behavior is not certified.
