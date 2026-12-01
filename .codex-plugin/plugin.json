@@ -1,0 +1,19 @@
+{
+  "name": "promptora-ai",
+  "version": "3.2.0",
+  "description": "Independent multilingual professional prompt engineering skill.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Promptora AI",
+    "shortDescription": "Create and improve professional AI prompts.",
+    "longDescription": "An independent multilingual skill for creating, optimizing, debugging and evaluating prompts, context, agents and AI workflows. Supports beginners and advanced users.",
+    "developerName": "Ammar Mohammed",
+    "category": "Productivity",
+    "capabilities": [
+      "Skills"
+    ]
+  },
+  "author": {
+    "name": "Ammar Mohammed"
+  }
+}
